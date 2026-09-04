@@ -244,6 +244,6 @@ R : Non, la taille de maille dépend automatiquement de la surface de la zone é
 
 | Date | Demande / remarque | Demandé par | Statut | Suivi / réponse |
 |---|---|---|---|---|
-| *jj/mm/aaaa* | *Exemple : "Pourquoi les papillons de nuit ne sont jamais dans les tableaux ?"* | *Nom* | Traité | *Réponse ajoutée en FAQ §10 et section §1.3* |
-| | | | À traiter | |
-| | | | | |
+| *04/09/2026* | *Exemple : "Peut-on ajouter l'ensemble des groupes taxonomique ?"* | Anonyme | en cours| Oui, possible mais celà nécéssites d'être claire sur les résultats, car les autres groupes étants moins suivis, les observations opportuniste ne permettent rarement d'avoir une vue d'ensemble sur le sujet. |
+| *07/09/2026* | *Exemple : "Est-ce qu'il est possible que le rapport prennent en compte les données POP et STERF ?"* | Anonyme 2 | en cours | Oui, mais celà demande du boulot pour identifiés ses données et de savoir comment les comptabilisés sur les cartes à la mailles, prise du centroides du transect/polygone ? ajout de l'espèces dans l'ensembles des mailles ? besoins d'en parler et de valider une méthode ensemble |
+| *10/09/2026* | *Exemple : "Peut-ton faire des analyser croisée avec le RPG"* | Anonyme 3| à traiter| Besoind de définir une méthodologie régionale avant d'aller plus loin. |
