@@ -1,5 +1,6 @@
 <html><body>
-<!--StartFragment--><html><head></head><body><h1>Comprendre les rapports naturalistes — guide méthodologique et FAQ</h1>
+<!--StartFragment--><html><head></head><body><h1>Comprendre les rapports naturalistes <br>
+Guide méthodologique et FAQ</h1>
 <blockquote>
 <p><strong>Statut : premier jet (v0.1)</strong> — document vivant, à compléter et corriger au fil des retours.
 Objectif : Être en mesure de comprendre d'où viennent les chiffres, cartes et graphiques d'un rapport.</p>
